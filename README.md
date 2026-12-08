@@ -1,40 +1,39 @@
 # Aashish K
 
-I run **Bhima Capital**, a holding company that acquires, builds and operates online businesses. I do the technical work myself: SEO tooling, web and e-commerce builds, and the infrastructure underneath them.
+I'm based in Toronto. I run **Bhima Capital**, a holding company that acquires, builds and operates online businesses, and I do the technical work myself: web builds, SEO tooling and the infrastructure underneath.
 
-Most of my code lives in private repos tied to live businesses. The contribution graph shows how much I ship. This page shows what it is.
+Most of my code is in private repos tied to live businesses. This page says what I work on and how I like to contribute.
+
+---
+
+## What I'm working on
+
+- **[SortingAlgo](https://sortingalgo.com)**: a free sorting-algorithm visualizer. It steps through each sort one comparison at a time, highlights the running pseudocode line, adds a plain-words caption per step, and has a guess mode ("what happens next?") and same-array races. English and Spanish, no sign-up.
+- **[link404](https://bhima-audit.pages.dev)**: a broken-link auditing service (FastAPI, running on a VPS). It finds dead outbound links, classifies redirects and flags domains that have changed hands.
+
+## How I contribute
+
+- I fix dead links and small documentation errors that I find while auditing.
+- If I suggest something I work on, my first line says so. If it doesn't fit, I take that as the answer.
+- The best way to reach me is a GitHub issue or a comment on a thread we share.
 
 ---
 
-## What I build
+## What else I build
 
-**SEO and link-building tooling**
-- **link404**: a FastAPI broken-link auditing service running on a VPS. It classifies redirects, detects hijacked domains, ranks link opportunities by semantic relevance and discovers resource lists on GitHub. This is mostly useful for hunting 301 redirects that link sellers tend to provide and is used to find boosted sites, it also helps to find out why certain sites have inflated domain metrics, and which kinds of links tend to correlate with traffic. → [bhima-audit.pages.dev](https://bhima-audit.pages.dev)
-- **Domain enrichment**: domain status checks over RDAP and DNS-over-HTTPS, plus a Google Apps Script pipeline that enriched ~1,800 domains with traffic, authority and contact data. The pipeline uses resumable triggers to work around execution limits.
-- **Prospecting**: tools that find newsletters and editorial link opportunities.
-
-**Web and e-commerce**
-- WordPress / WooCommerce stores and block (FSE) themes. I build on native hooks rather than page builders.
-- Static sites built with Eleventy on Cloudflare Pages, proxied into main domains.
-- A multi-site build queue. Daily checks and indexing jobs for each site run on GitHub Actions.
-
-**Outreach and PR automation**
-- A reactive PR pipeline that matches journalist queries to experts.
-- Email discovery and verification feeding outreach campaigns.
-
-**AI-assisted workflows**
-- Reusable Claude Code skill pipelines for SEO audits, content operations and link building.
-
----
+- WordPress / WooCommerce stores and block (FSE) themes, built on native hooks rather than page builders.
+- Static sites on Cloudflare Pages, with scheduled checks and jobs on GitHub Actions.
+- Outreach and PR tooling for HealthSpark PR: journalist-query matching and email verification.
+- Domain checks over RDAP and DNS-over-HTTPS, and a Google Apps Script pipeline that enriched about 1,800 domains.
 
 ## Stack
 
-`Python` `FastAPI` `PHP` `WordPress` `WooCommerce` `JavaScript` `Google Apps Script` `Cloudflare Pages & Workers` `Ubuntu / Vultr` `GitHub Actions` `Claude Code`
+`Python` `FastAPI` `PHP` `WordPress` `WooCommerce` `JavaScript` `TypeScript` `Google Apps Script` `Cloudflare Pages & Workers` `GitHub Actions` `Claude Code`
 
 ---
 
 ## Businesses I operate
 
 - **[GulfPhysio](https://gulfphysio.com)**: a physiotherapy and clinic supply store in the UAE
-- **[HealthSpark PR](https://healthsparkpr.com)**: a Toronto PR agency for health, wellness and beauty. It gets clinicians quoted as experts and earns editorial coverage for consumer health brands.
-- **[PowerYourCurls](https://poweryourcurls.com)**: a curly hair store and resource, with products from multiple brands plus care guides.
+- **[HealthSpark PR](https://healthsparkpr.com)**: a Toronto PR agency for health, wellness and beauty brands
+- **[PowerYourCurls](https://poweryourcurls.com)**: a curly hair store and resource, with products from several brands and care guides
